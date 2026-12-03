@@ -5,17 +5,18 @@
   components:
   - type: GridSpawn
     groups:
-      mining: !type:GridSpawnGroup # Floofstation - salvage gets the pathfinder as their shuttle
+      mining: !type:GridSpawnGroup # Floofstation - salvage gets the Hobgoblin as their shuttle :D
         paths:
         - /Maps/Floof/Shuttles/Salvage/Hobgoblin.yml # Floofstation - change this to change salv shuttle
         nameGrid: true
         name: Hobgoblin
+
 - type: gameMap
   id: Mesa
   mapName: 'Mesa Station'
   mapPath: /Maps/Floof/mesa.yml
   minPlayers: 40 #
-  maxPlayers: 90 #
+  maxPlayers: 100 #
   stations:
     Mesa:
       stationProto: StationMesa
@@ -32,6 +33,7 @@
       - type: StationJobs
         availableJobs:
           Passenger: [ -1, -1 ]
+#          Anomaly: [ 1, 2 ] # Floofstation - I have no idea if this role is ever coming back, but in the event it is, im putting down a limit of 2 for no other reason than having a 'this station is not big enough for the two of us' moment
           Captain: [ 1, 1 ]
           # Service
           HeadOfPersonnel: [ 1, 1 ]
@@ -59,7 +61,7 @@
           # Medical
           ChiefMedicalOfficer: [ 1, 1 ]
           Chemist: [ 2, 2 ]
-          Paramedic: [1, 2 ]
+          Paramedic: [ 1, 2 ]
           Psychologist: [ 1, 1 ]
           MedicalDoctor: [ 4, 6 ]
           MedicalIntern: [ 2, 4 ]
