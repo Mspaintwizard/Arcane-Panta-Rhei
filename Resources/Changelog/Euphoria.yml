@@ -7594,3 +7594,45 @@ Entries:
         reduced.
   id: 937
   time: '2026-12-12T02:58:29.0000000+00:00'
+- author: sprkl
+  changes:
+    - type: Fix
+      message: Sample Collectors will not roll antag roles.
+  id: 938
+  time: '2026-12-17T12:39:01.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Add
+      message: >-
+        Added the ability to lick pens, ores, and trash. Added the ability to
+        bite pens.
+  id: 939
+  time: '2026-12-17T12:41:15.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Tweak
+      message: Made the sec quadborg blue for bluesec.
+  id: 940
+  time: '2026-12-17T12:43:01.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Add
+      message: Surgery. Surgery actions can be taken on mobs that support it.
+    - type: Tweak
+      message: >-
+        LewdOrgans now identify as a type of sexual organ that can be
+        referenced.
+    - type: Add
+      message: Ability to repair heat damage through surgery.
+    - type: Add
+      message: Ability to remove damage by replacing organs.
+  id: 941
+  time: '2026-12-17T12:45:15.0000000+00:00'
+- author: LynnWaffle
+  changes:
+    - type: Add
+      message: >-
+        Two new Captain uniforms, fresh off of Central Command's (or whoever
+        they pay to make clothing's) presses.
+  id: 942
+  time: '2026-12-17T12:47:02.0000000+00:00'
