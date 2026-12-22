@@ -7644,3 +7644,11 @@ Entries:
         projectiles and ropes.
   id: 943
   time: '2026-12-22T06:59:21.0000000+00:00'
+- author: pogitm
+  changes:
+    - type: Tweak
+      message: >-
+        fixed parenting to allow the expected objects to be stored in the pack,
+        mostly for lighters
+  id: 944
+  time: '2026-12-22T23:54:11.0000000+00:00'
