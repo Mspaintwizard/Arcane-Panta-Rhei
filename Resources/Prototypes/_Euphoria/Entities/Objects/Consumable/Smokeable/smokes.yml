@@ -7,12 +7,6 @@
   - type: Storage
     grid:
     - 0,0,4,1
-    whitelist:
-      tags:
-      - RollingPaper
-      - CigFilter
-      - Smokable
-      - Cigarette
   - type: EntityTableContainerFill
     containers:
       storagebase:
