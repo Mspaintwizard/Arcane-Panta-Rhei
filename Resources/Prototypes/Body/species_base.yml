@@ -183,6 +183,7 @@
     action: ActionToggleWaggingVulpkanin
   - type: OfferItem
   - type: CrawlingExtensions # under-furniture crawling
+  - type: NoCollisionWake
   # End Euphoria additions
   - type: RMCSetPose # DeltaV - RMC pose port
 
