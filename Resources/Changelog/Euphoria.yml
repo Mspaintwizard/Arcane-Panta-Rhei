@@ -7658,3 +7658,9 @@ Entries:
       message: 'Malign windows can now be licked. '
   id: 945
   time: '2026-12-23T21:55:36.0000000+00:00'
+- author: BlitzTheSquishy
+  changes:
+    - type: Fix
+      message: Clown Noses actually appear in the mask slot upon arrival
+  id: 946
+  time: '2026-12-23T22:02:55.0000000+00:00'
