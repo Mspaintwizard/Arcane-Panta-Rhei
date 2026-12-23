@@ -7664,3 +7664,13 @@ Entries:
       message: Clown Noses actually appear in the mask slot upon arrival
   id: 946
   time: '2026-12-23T22:02:55.0000000+00:00'
+- author: PilkersGit
+  changes:
+    - type: Add
+      message: Added the trans scarf and long bacon scarf to loadouts.
+    - type: Tweak
+      message: >-
+        Moved the contraband inventory from the Pride-O-Mat to the standard
+        inventory. 
+  id: 947
+  time: '2026-12-23T22:05:16.0000000+00:00'
