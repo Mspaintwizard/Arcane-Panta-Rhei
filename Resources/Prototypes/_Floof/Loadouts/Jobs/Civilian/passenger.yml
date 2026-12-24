@@ -1274,6 +1274,12 @@
   groupBy: "scarf"
 
 - type: loadout
+  id: ClothingNeckScarfStripedLesbianLong
+  equipment:
+    neck: ClothingNeckScarfStripedLesbianLong
+  groupBy: "scarf"
+
+- type: loadout
   id: ClothingNeckScarfStripedNonBinary
   equipment:
     neck: ClothingNeckScarfStripedNonBinary
@@ -1289,6 +1295,12 @@
   id: ClothingNeckScarfStripedRainbow
   equipment:
     neck: ClothingNeckScarfStripedRainbow
+  groupBy: "scarf"
+
+- type: loadout
+  id: ClothingNeckScarfStripedTrans
+  equipment:
+    neck: ClothingNeckScarfStripedTrans
   groupBy: "scarf"
 
 - type: loadout

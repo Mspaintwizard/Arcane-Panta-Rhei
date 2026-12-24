@@ -20,4 +20,4 @@
 - type: loadout
   id: ClownNose
   equipment:
-    gloves: ClothingMaskClownNose
+    mask: ClothingMaskClownNose

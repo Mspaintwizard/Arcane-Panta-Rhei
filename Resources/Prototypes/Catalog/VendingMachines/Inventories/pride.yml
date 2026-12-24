@@ -47,6 +47,7 @@
     ClothingNeckScarfStripedGay: 2
     ClothingNeckScarfStripedInter: 2
     ClothingNeckScarfStripedLesbian: 2
+    ClothingNeckScarfStripedLesbianLong: 2 # Euphoria - Moved from contraband inventory.
     ClothingNeckScarfStripedPan: 2
     ClothingNeckScarfStripedNonBinary: 2
     ClothingNeckScarfStripedRainbow: 2
@@ -79,9 +80,7 @@
     ClothingUnderSocksPridePan: 2
     ClothingUnderSocksPrideTrans: 2
     # Floofstation section end
-  contrabandInventory:
-    ClothingNeckScarfStripedLesbianLong: 2
-    ClothingUniformJumpskirtColorRainbow: 2
+ # contrabandInventory:  #Euphoria - Removed contraband category.
     # 3 for more friends!
     ClothingUnderSocksCoderValid: 3 # Floofstation
     ClothingHandsCoderValidWarmers: 3 # Floofstation
