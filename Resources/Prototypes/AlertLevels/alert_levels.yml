@@ -79,7 +79,7 @@
       emergencyLightColor: CadetBlue
       forceEnableEmergencyLights: true
       shuttleTime: 600
-    orange: # DeltaV - zeta Euphoria - back to orange
+    zeta: # DeltaV - zeta Euphoria - back to orange
       announcement: alert-level-zeta-announcement
       selectable: false
       disableSelection: true
