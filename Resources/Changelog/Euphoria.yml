@@ -7674,3 +7674,9 @@ Entries:
         inventory. 
   id: 947
   time: '2026-12-23T22:05:16.0000000+00:00'
+- author: sprkl
+  changes:
+    - type: Add
+      message: Added the ability to remove the tops from the dancer outfits.
+  id: 948
+  time: '2026-12-31T01:49:17.0000000+00:00'
