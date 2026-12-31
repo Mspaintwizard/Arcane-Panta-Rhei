@@ -1,4 +1,24 @@
 - type: entity
+  abstract: true
+  parent: [ClothingUniformSkirtBase, BaseFoldable]
+  id: ClothingUniformSkirtBaseFoldable
+  components:
+  - type: Appearance
+  - type: Sprite
+    layers:
+    - state: icon
+      map: ["unfoldedLayer"]
+    - state: icon-folded
+      map: ["foldedLayer"]
+      visible: false
+  - type: Foldable
+    canFoldInsideContainer: true
+    foldVerbText: fold-removetop-verb
+    unfoldVerbText: fold-addtop-verb
+  - type: FoldableClothing
+    foldedEquippedPrefix: folded
+
+- type: entity
   parent: [ClothingUniformNakedBase, ClothingUniformBase]
   id: ClothingUniformNudityPermit
   name: public nudity permit
@@ -12,7 +32,7 @@
     sprite: _Floof/Clothing/Uniforms/nuditypermit.rsi
     equipDelay: 0
     unequipDelay: 0
-  
+
 
 - type: entity
   parent: [ClothingUniformShirtlessAccessibleBase, ClothingUniformBaseSwitch]
@@ -200,7 +220,7 @@
     sprite: _Floof/Clothing/Uniforms/flamencodress.rsi
 
 - type: entity
-  parent: ClothingUniformSkirtBase
+  parent: ClothingUniformSkirtBaseFoldable
   id: ClothingUniformRedDancersGarb
   name: red dancers garb
   description: A red top and matching skirt that reveals a LOT of thigh!
@@ -211,7 +231,7 @@
     sprite: _Floof/Clothing/Uniforms/reddancersgarb.rsi
 
 - type: entity
-  parent: ClothingUniformSkirtBase
+  parent: ClothingUniformSkirtBaseFoldable
   id: ClothingUniformBandedDancersGarb
   name: banded dancers garb
   description: A red top and matching skirt that rides high but hides the thigh!

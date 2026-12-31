@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-4.0",
-  "copyright": "Fenny#8008",
+  "copyright": "Fenny#8008, folded edit by sprkl",
   "size": {
     "x": 32,
     "y": 32
@@ -11,8 +11,15 @@
         "name": "equipped-INNERCLOTHING",
         "directions": 4
     },
+	{
+        "name": "folded-equipped-INNERCLOTHING",
+        "directions": 4
+    },
     {
       "name": "icon"
+    },
+    {
+      "name": "icon-folded"
     },
     {
       "name": "inhand-left",
