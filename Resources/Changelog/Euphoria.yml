@@ -7680,3 +7680,143 @@ Entries:
       message: Added the ability to remove the tops from the dancer outfits.
   id: 948
   time: '2026-12-31T01:49:17.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Tweak
+      message: Universals are cheaper now.
+    - type: Tweak
+      message: >-
+        the cowboy crate now has 2 rifles, 2 ammo boxes, 2 hats, and 2 pairs of
+        boots
+    - type: Add
+      message: Add animation to the radiant sword
+    - type: Tweak
+      message: The set of ion laws has been refined to a smaller set of the best laws.
+    - type: Fix
+      message: >-
+        Fixed some visitor shuttles (e.g. Asakim, Interdyne Chemists, Syndie
+        Recruiter, etc) not spawning.
+    - type: Tweak
+      message: There should roughly be 1.5x as many random shuttle events per round.
+    - type: Tweak
+      message: >-
+        Slightly increased the chances of Asakim, LoneOp and SRN events to
+        happen.
+    - type: Tweak
+      message: >-
+        Asakim and Hitman shuttles are now more likely to appear during survival
+        rounds.
+    - type: Fix
+      message: Onis should again be able to drink tea without getting poisoned.
+    - type: Tweak
+      message: Cosmic Censer no longer mindwipes people who were not cultists.
+    - type: Tweak
+      message: >-
+        Ejecting from a security belt now prioritizes the handgun instead of the
+        radio!
+    - type: Fix
+      message: Holy water now heals when injected into someone's bloodstream.
+    - type: Fix
+      message: Kitsune can eat raw meat without getting poisoned again.
+    - type: Tweak
+      message: >-
+        Hristovs are now bulkier and require use of a bipod to aim properly, but
+        fire slightly faster when aimed.
+    - type: Tweak
+      message: >-
+        .60 antimateriel bullets now pierce up to 3 regular walls, windows, and
+        airlocks. To shreds you say?
+    - type: Fix
+      message: Fix lack of justice access on AA
+    - type: Tweak
+      message: Reduced ARCS slowdown to 10%
+    - type: Tweak
+      message: >-
+        Increased ARCS explosion resist to 40%, Caustic Resist to 10%. Reduced
+        the Heat resist to 10% and removed ranged stamina resist to match
+        upstream Riot Suit
+    - type: Tweak
+      message: Replaced the ARCS with the Riot Suit in the Swat Crate
+    - type: Fix
+      message: >-
+        Hitmen can no longer get nuclear operatives nor characters with the
+        marked as protected trait as targets.
+    - type: Fix
+      message: >-
+        SRN will no longer get command with unborgable as a 'Condemn them to
+        Metal' objective.
+    - type: Fix
+      message: The syndicate recruiter's ship no longer has AA on it's doors.
+    - type: Fix
+      message: The synthesis ship no longer has AA on it's doors.
+    - type: Tweak
+      message: >-
+        The synthesis ship is now power independent from the station, with a 17
+        kW generator.
+    - type: Add
+      message: New syndicate evacuation pod for the shuttle event
+    - type: Tweak
+      message: Most syndicate shuttles should now have a syndicate fax machine.
+    - type: Tweak
+      message: Medkits now occupy a 2x3 in your bag, from 2x4.
+    - type: Add
+      message: >-
+        Added Unorbitable component, which prevents entities from being
+        followed/warped to.
+    - type: Fix
+      message: Removed suit coordinates for Arms Dealer, Asakim, and SRN ghost roles.
+    - type: Remove
+      message: >-
+        Chameleon thieving gloves have been removed from the syndicate uplink.
+        You can always ask nicely, right?
+    - type: Add
+      message: >-
+        Syndicate and hitman business cards now embed if they are throwing at
+        someone.
+    - type: Fix
+      message: >-
+        The health analyzer will again show if the patient is unborgable,
+        unrevivable, or uncloneable.
+    - type: Fix
+      message: Mothroach grenades actually work again.
+    - type: Tweak
+      message: Ninja's katana dash now has a 5 second cooldown between uses.
+    - type: Tweak
+      message: >-
+        Ninja's katana dash now takes 30 seconds to recharge each use, up from
+        20 seconds.
+    - type: Tweak
+      message: >-
+        Reduced skia's healing in the dark from 5 of each damage type to 2 of
+        each damage type.
+    - type: Tweak
+      message: Increased skia's damage from light from 1.5 brute to 2 brute.
+    - type: Tweak
+      message: Revenant's melee attack will now reveal them for 2 seconds.
+    - type: Add
+      message: The Patos can now be purchased from logistics.
+    - type: Fix
+      message: Diona who become trees are 'rooted' in place again.
+    - type: Add
+      message: Communications consoles have been redesigned!
+    - type: Add
+      message: >-
+        Command can now declare alert level Zeta as a form of mayday to call an
+        expedited evacuation. Two authorizations are required.
+    - type: Add
+      message: >-
+        Command can now request the nuclear authentication codes to scuttle the
+        station. Three authorizations are required.
+    - type: Add
+      message: >-
+        Status displays have been redesigned and can now be configured to show
+        scrolling text, an image for the alert level, borders for the alert
+        level, the current time, or shuttle ETA/ETD
+    - type: Tweak
+      message: the hushpup now makes less sound when fired.
+    - type: Add
+      message: New caseless shotgun shells that wont leave behind a trace!
+    - type: Tweak
+      message: The Hushpup now comes equiped with caseless shotgun shells!
+  id: 949
+  time: '2026-12-31T06:54:02.0000000+00:00'
