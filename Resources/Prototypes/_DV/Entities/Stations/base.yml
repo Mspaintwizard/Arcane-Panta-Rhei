@@ -57,4 +57,4 @@
   - type: DVStationKeycardAuthenticationDevice
     actionThresholds:
       Mayday: 2
-      Scuttling: 3
+      Scuttling: 20 #Euphoria - set this to 20 to prevent its use while rules/suitability is worked out.
