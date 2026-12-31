@@ -578,7 +578,7 @@
     - !type:NestedSelector # Euph
       tableId: UnknownShuttlesTable
     - !type:NestedSelector # Euph - it wasn't added anywhere by d-v
-      tableId: UnknownShuttlesFreelanceTableDeltaV
+      tableId: UnknownShuttlesTableDeltaV
       weight: 0.5 # Can contain
 
 
