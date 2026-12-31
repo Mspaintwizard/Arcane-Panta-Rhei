@@ -44,7 +44,7 @@
     unique: true
   - type: PickRandomPerson
     filters:
-    #only comand
+    #only comand, command cannot be objective immune
     - !type:BodyMindFilter
       whitelist:
         components:

@@ -246,7 +246,6 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
-  - RampingStationEventScheduler # DeltaV
   - GlimmerEventScheduler # DeltaV
 
 - type: gamePreset

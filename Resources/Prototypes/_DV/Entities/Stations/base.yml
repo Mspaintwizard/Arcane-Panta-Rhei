@@ -49,3 +49,12 @@
   components:
   - type: StationLavalandSpawner # Floofstation - changed to spawn lavaland
     prototype: Lavaland
+
+- type: entity
+  abstract: true
+  id: BaseStationKeycardAuthenticationDevice
+  components:
+  - type: DVStationKeycardAuthenticationDevice
+    actionThresholds:
+      Mayday: 2
+      Scuttling: 100 #Euphoria - set this to 20 to prevent its use while rules/suitability is worked out.
